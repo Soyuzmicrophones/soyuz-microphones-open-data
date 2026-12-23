@@ -21,17 +21,24 @@
     "disclaimer": "Sensitivity value is provided as a published specification."
   },
   "frequency_response": {
-    "data_type": "relative_frequency_response",
+    "data_type": "digitized_chart_frequency_response",
+    "response_scale": {
+      "unit": "dB",
+      "reference": "level_aligned_to_011_FET_at_1_kHz",
+      "normalized": true
+    },
     "variants": [
       "cardioid"
     ],
-    "format": [],
+    "format": [
+      "csv",
+      "png"
+    ],
     "published_frequency_range_hz": {
       "min": 20,
       "max": 20000
     },
-    "measurement_data_included": false,
-    "disclaimer": "Only the published frequency range is provided; no measurement data is included. Not a performance ranking."
+    "disclaimer": "CSV values are digitized from the cardioid frequency response chart and are approximate; the overall level is aligned to the 011 FET curve at 1 kHz. Not a performance ranking."
   },
   "electrical_specifications": {
     "output_impedance_ohm": 150,
