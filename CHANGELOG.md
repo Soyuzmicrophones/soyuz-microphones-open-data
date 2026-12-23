@@ -6,7 +6,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased]
 ### Added
-- (Add upcoming changes here)
+- Added 011 Stage product metadata (published specifications, without frequency-response data).
 
 ### Changed
 - (Add upcoming changes here)
