@@ -47,8 +47,8 @@
   },
 
   "electrical_specifications": {
-    "output_impedance_ohm": 190,
-    "self_noise_dba": 20,
+    "output_impedance_ohm": 150,
+    "self_noise_dba": 18,
     "max_spl_db": 140,
     "powering": {
       "requires_external_power_supply": false,
@@ -60,7 +60,7 @@
 
   "physical_specifications": {
     "dimensions_mm": {
-      "length": 110,
+      "length": 100,
       "diameter": 55
     },
     "weight_g": 300,

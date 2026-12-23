@@ -14,6 +14,13 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 ### Fixed
 - (Add upcoming changes here)
 
+## [1.2.3] - 2026-12-23
+### Fixed
+- Corrected the 011 FET dimensions to 91 x 19 mm and weight to 76 g.
+- Corrected the 1973 output impedance to 150 ohm, self-noise to 18 dBA and length to 100 mm.
+- Corrected The Launcher Deluxe input to a combined XLR/TRS connector.
+- Rebuilt the flat NDJSON distribution.
+
 ## [1.2.2] - 2026-09-29
 ### Fixed
 - Corrected the 023 Bomblet and 023 MALFA classification to large-diaphragm condenser.

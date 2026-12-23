@@ -59,10 +59,10 @@
 
   "physical_specifications": {
     "dimensions_mm": {
-      "length": 120,
-      "diameter": 18
+      "length": 91,
+      "diameter": 19
     },
-    "weight_g": 200,
+    "weight_g": 76,
     "disclaimer": "Physical specifications are provided as published specifications."
   },
 

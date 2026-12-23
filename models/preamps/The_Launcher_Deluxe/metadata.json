@@ -40,7 +40,7 @@
 
   "connectivity": {
     "input_type": [
-      "XLR_mic_in"
+      "XLR_TRS_combo_in"
     ],
     "output_type": [
       "XLR_mic_out"
