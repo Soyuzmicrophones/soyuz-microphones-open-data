@@ -6,8 +6,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased]
 ### Added
-- Added 011 Stage product metadata (published specifications).
-- Added 011 Stage cardioid frequency-response CSV and PNG, digitized from the published chart.
+- (Add upcoming changes here)
 
 ### Changed
 - (Add upcoming changes here)

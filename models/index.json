@@ -80,13 +80,6 @@
         "type": "Dynamic microphone",
         "class": "Dynamic",
         "electronics": "Passive"
-      },
-      {
-        "id": "011_Stage",
-        "name": "011 Stage",
-        "type": "Condenser microphone",
-        "class": "SDC",
-        "electronics": "FET"
       }
     ],
     "preamps": [

@@ -25,7 +25,6 @@
 - СОЮЗ 023 MALFA — https://soyuzmicrophones.ru/catalog/microphones/023/
 - СОЮЗ 1973 — https://soyuzmicrophones.ru/catalog/microphones/1973/
 - СОЮЗ 011 FET — https://soyuzmicrophones.ru/catalog/microphones/011/
-- СОЮЗ 011 Stage — https://soyuzmicrophones.ru/catalog/microphones/011-stage/
 - СОЮЗ V1 — https://soyuzmicrophones.ru/catalog/microphones/v1/
 
 Предусилители и inline:
